@@ -402,7 +402,7 @@ with mid:
         "**Açıklamalar:**\n\n"
         "- **Hipertansiyon:** `0` = Yok, `1` = Var\n"
         "- **Kalp Hastalığı:** `0` = Yok, `1` = Var\n"
-        "- **Not:** Tek bir değer sonucu tek başına belirlemez. HbA1c ve kan şekeri gibi değişkenler genelde daha belirleyicidir."
+        
     )
 
     if submit:
